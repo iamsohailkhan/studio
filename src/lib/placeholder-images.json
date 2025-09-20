@@ -1,3 +1,22 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "team-member-1",
+      "description": "Photo of Jane Doe, CEO",
+      "imageUrl": "https://picsum.photos/seed/101/400/400",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "team-member-2",
+      "description": "Photo of John Smith, CTO",
+      "imageUrl": "https://picsum.photos/seed/102/400/400",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "team-member-3",
+      "description": "Photo of Sarah Chen, Lead Designer",
+      "imageUrl": "https://picsum.photos/seed/103/400/400",
+      "imageHint": "woman designer"
+    }
+  ]
 }
