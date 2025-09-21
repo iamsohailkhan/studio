@@ -20,7 +20,7 @@ export function Contact() {
               <div className="space-y-3 text-muted-foreground">
                 <p className="flex items-center gap-3">
                   <Mail className="w-5 h-5 text-primary" />
-                  <a href="mailto:abdulazeem@softrapolate.com" className="hover:text-primary">abdulazeem@softrapolate.com</a>
+                  <a href="mailto:sohail.khan@softrapolate.com" className="hover:text-primary">sohail.khan@softrapolate.com</a>
                 </p>
                 <p className="flex items-center gap-3">
                   <Phone className="w-5 h-5 text-primary" />

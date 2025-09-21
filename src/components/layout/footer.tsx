@@ -38,7 +38,7 @@ export function Footer() {
             <ul className="mt-4 space-y-2">
               <li className="flex items-center">
                 <Mail className="h-4 w-4 mr-2 flex-shrink-0" />
-                <a href="mailto:abdulazeem@softrapolate.com" className="text-sm text-muted-foreground hover:text-primary">abdulazeem@softrapolate.com</a>
+                <a href="mailto:sohail.khan@softrapolate.com" className="text-sm text-muted-foreground hover:text-primary">sohail.khan@softrapolate.com</a>
               </li>
               <li className="flex items-center">
                 <Phone className="h-4 w-4 mr-2 flex-shrink-0" />
