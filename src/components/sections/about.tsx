@@ -35,7 +35,7 @@ export function About() {
         {/* Team Section */}
         <div>
           <h3 className="text-2xl font-bold font-headline tracking-tighter sm:text-3xl md:text-4xl text-center mb-12">Meet the Team</h3>
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 max-w-2xl mx-auto">
             {team.map((member) => {
               const placeholder = PlaceHolderImages.find(p => p.id === member.id);
               return (
