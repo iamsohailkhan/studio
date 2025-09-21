@@ -20,7 +20,7 @@ export function Header() {
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/80 backdrop-blur-lg">
       <div className="container flex h-16 max-w-screen-2xl items-center">
         <Link href="/" className="flex items-center space-x-2 mr-6">
-          <Image src="/logo.png" alt="Softrapolate Logo" width={32} height={32} className="transition-transform duration-300 hover:rotate-12" />
+          <Image src="/SOFTRAPOLATE(1).png" alt="Softrapolate Logo" width={32} height={32} className="transition-transform duration-300 hover:rotate-12" />
           <span className="font-bold font-headline text-xl inline-block">SOFTRAPOLATE</span>
         </Link>
         <nav className="hidden md:flex items-center space-x-6 text-sm font-medium">
@@ -49,7 +49,7 @@ export function Header() {
               <div className="flex flex-col h-full">
                 <div className="flex items-center justify-between border-b pb-4">
                   <Link href="/" className="flex items-center space-x-2" onClick={() => setSheetOpen(false)}>
-                    <Image src="/logo.png" alt="Softrapolate Logo" width={28} height={28} />
+                    <Image src="/SOFTRAPOLATE(1).png" alt="Softrapolate Logo" width={28} height={28} />
                     <span className="font-bold font-headline">SOFTRAPOLATE</span>
                   </Link>
                 </div>

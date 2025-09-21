@@ -11,7 +11,7 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div className="space-y-4">
             <Link href="/" className="flex items-center space-x-2">
-              <Image src="/logo.png" alt="Softrapolate Logo" width={40} height={40} className="transition-transform duration-300 hover:rotate-12" />
+              <Image src="/SOFTRAPOLATE(1).png" alt="Softrapolate Logo" width={40} height={40} className="transition-transform duration-300 hover:rotate-12" />
               <span className="text-xl font-bold font-headline">SOFTRAPOLATE</span>
             </Link>
             <p className="text-sm text-muted-foreground">
