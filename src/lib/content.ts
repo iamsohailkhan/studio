@@ -66,17 +66,12 @@ export const values: Value[] = [
 export const team: TeamMember[] = [
   {
     id: 'team-member-1',
-    name: 'Jane Doe',
-    role: 'Chief Executive Officer',
+    name: 'Irfana Khanam',
+    role: 'Founder & CEO',
   },
   {
     id: 'team-member-2',
-    name: 'John Smith',
-    role: 'Chief Technology Officer',
-  },
-  {
-    id: 'team-member-3',
-    name: 'Sarah Chen',
-    role: 'Lead Designer',
+    name: 'Sohail Khan',
+    role: 'Co-Founder & CTO',
   },
 ];

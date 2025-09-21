@@ -4,8 +4,8 @@ import { APIProvider, Map, Marker } from '@vis.gl/react-google-maps';
 
 const GoogleMap = () => {
   const apiKey = process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY;
-  // Placeholder coordinates (e.g., San Francisco)
-  const position = { lat: 37.7749, lng: -122.4194 }; 
+  // Coordinates for 953 Catamaran Ct, Alpharetta GA 30005
+  const position = { lat: 34.0933, lng: -84.2800 }; 
 
   if (!apiKey || apiKey === "YOUR_API_KEY_HERE") {
     return (
@@ -31,7 +31,7 @@ const GoogleMap = () => {
     <APIProvider apiKey={apiKey}>
       <Map
         defaultCenter={position}
-        defaultZoom={12}
+        defaultZoom={15}
         gestureHandling={'greedy'}
         disableDefaultUI={true}
         mapId="softrapolate_map"

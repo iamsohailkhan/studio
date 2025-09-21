@@ -20,15 +20,15 @@ export function Contact() {
               <div className="space-y-3 text-muted-foreground">
                 <p className="flex items-center gap-3">
                   <Mail className="w-5 h-5 text-primary" />
-                  <a href="mailto:contact@softrapolate.com" className="hover:text-primary">contact@softrapolate.com</a>
+                  <a href="mailto:abdulazeem@softrapolate.com" className="hover:text-primary">abdulazeem@softrapolate.com</a>
                 </p>
                 <p className="flex items-center gap-3">
                   <Phone className="w-5 h-5 text-primary" />
-                  <a href="tel:+1234567890" className="hover:text-primary">(123) 456-7890</a>
+                  <a href="tel:+14703855850" className="hover:text-primary">+1 (470) 385-5850</a>
                 </p>
                 <p className="flex items-center gap-3">
                   <MapPin className="w-5 h-5 text-primary" />
-                  <span>123 Innovation Drive, Tech City, 12345</span>
+                  <span>953 Catamaran Ct, Alpharetta GA 30005</span>
                 </p>
               </div>
             </div>
