@@ -1,12 +1,12 @@
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
-import { ArrowRight, Cpu } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 
 export function Hero() {
   return (
     <section className="relative w-full py-24 md:py-40 lg:py-48 overflow-hidden">
        <div className="absolute inset-0 z-0 opacity-20">
-        <div className="absolute inset-0 bg-grid-pattern"></div>
+        <div className="absolute inset-0 bg-grid-pattern animate-grid-pan"></div>
         <div className="absolute inset-0 bg-radial-gradient"></div>
       </div>
       <div className="container relative z-10 px-4 md:px-6">
