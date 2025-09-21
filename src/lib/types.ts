@@ -1,7 +1,7 @@
 import type { LucideIcon } from 'lucide-react';
 
 export type Service = {
-  icon: LucideIcon;
+  iconName: string;
   title: string;
   description: string;
 };

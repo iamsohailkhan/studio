@@ -1,9 +1,5 @@
 import type { Service, Value, TeamMember } from './types';
 import {
-  Bot,
-  Server,
-  Briefcase,
-  BrainCircuit,
   Lightbulb,
   ShieldCheck,
   HeartHandshake,
@@ -12,25 +8,25 @@ import {
 
 export const services: Service[] = [
   {
-    icon: Bot,
+    iconName: 'Bot',
     title: 'AI Website Building',
     description:
       'Create stunning, intelligent websites in minutes. Our AI-powered platform understands your needs and builds a professional online presence for you, no coding required.',
   },
   {
-    icon: Server,
+    iconName: 'Server',
     title: 'Hosting Solutions',
     description:
       'Reliable, scalable, and secure hosting that grows with your business. We provide optimized solutions to ensure your website is fast and always online.',
   },
   {
-    icon: Briefcase,
+    iconName: 'Briefcase',
     title: 'Business & Productivity Software',
     description:
       'Streamline your operations with our suite of smart software. From project management to customer relations, our tools are designed to boost your efficiency.',
   },
   {
-    icon: BrainCircuit,
+    iconName: 'BrainCircuit',
     title: 'Custom AI App Development',
     description:
       'Bring your unique ideas to life. Our expert team develops bespoke AI applications tailored to your specific business challenges and opportunities.',

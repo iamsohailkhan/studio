@@ -17,18 +17,18 @@ export function Header() {
   const [isSheetOpen, setSheetOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container flex h-14 max-w-screen-2xl items-center">
+    <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/80 backdrop-blur-lg">
+      <div className="container flex h-16 max-w-screen-2xl items-center">
         <Link href="/" className="flex items-center space-x-2 mr-6">
-          <Rocket className="h-6 w-6 text-primary" />
-          <span className="font-bold font-headline inline-block">SOFTRAPOLATE</span>
+          <Rocket className="h-7 w-7 text-primary" />
+          <span className="font-bold font-headline text-xl inline-block">SOFTRAPOLATE</span>
         </Link>
         <nav className="hidden md:flex items-center space-x-6 text-sm font-medium">
           {navLinks.map((link) => (
             <Link
               key={link.href}
               href={link.href}
-              className="transition-colors hover:text-accent"
+              className="transition-colors hover:text-primary"
             >
               {link.label}
             </Link>
@@ -45,7 +45,7 @@ export function Header() {
                 <span className="sr-only">Open Menu</span>
               </Button>
             </SheetTrigger>
-            <SheetContent side="left">
+            <SheetContent side="left" className="bg-background/95">
               <div className="flex flex-col h-full">
                 <div className="flex items-center justify-between border-b pb-4">
                   <Link href="/" className="flex items-center space-x-2" onClick={() => setSheetOpen(false)}>
@@ -58,7 +58,7 @@ export function Header() {
                     <Link
                       key={link.href}
                       href={link.href}
-                      className="text-lg font-medium transition-colors hover:text-accent"
+                      className="text-lg font-medium transition-colors hover:text-primary"
                       onClick={() => setSheetOpen(false)}
                     >
                       {link.label}

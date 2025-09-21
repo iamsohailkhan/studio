@@ -16,6 +16,13 @@ export default {
       },
     },
     extend: {
+      backgroundImage: {
+        'grid-pattern': "linear-gradient(to right, hsl(var(--primary) / 0.1) 1px, transparent 1px), linear-gradient(to bottom, hsl(var(--primary) / 0.1) 1px, transparent 1px)",
+        'radial-gradient': "radial-gradient(circle at center, hsl(var(--primary) / 0.1), transparent 60%)",
+      },
+      backgroundSize: {
+        'grid-pattern': '2rem 2rem',
+      },
       fontFamily: {
         body: ['Inter', 'sans-serif'],
         headline: ['"Space Grotesk"', 'sans-serif'],
