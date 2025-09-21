@@ -14,11 +14,11 @@ const GoogleMap = () => {
           <p className="font-semibold">Google Map could not be loaded.</p>
           <p className="text-sm">
             Please provide a Google Maps API key in your{' '}
-            <code className="bg-gray-200 dark:bg-gray-700 text-black dark:text-white px-1 py-0.5 rounded-sm font-mono text-xs">
+            <code className="bg-card px-1 py-0.5 rounded-sm font-mono text-xs">
               .env.local
             </code>{' '}
             file as{' '}
-            <code className="bg-gray-200 dark:bg-gray-700 text-black dark:text-white px-1 py-0.5 rounded-sm font-mono text-xs">
+            <code className="bg-card px-1 py-0.5 rounded-sm font-mono text-xs">
               NEXT_PUBLIC_GOOGLE_MAPS_API_KEY
             </code>.
           </p>
